@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+   
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container-fluid">
+            <img src="logo.jpg" alt="Logo" class="navbar-logo" width="50px" height="50px">
+            <a class="navbar-brand" href="#">Group 4</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="student.html">Student</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="">Attendance</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="">Form</a></li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container border main-container">
+        <div class="row">
+            
+            <div class="col-md-4">
+                <div class="card mb-3 bg-primary text-white stat-card">
+                    <div class="card-body">
+                        <h2 style="color: aliceblue;">10</h2>
+                        <h5>Total Student</h5>
+                        <a href="#" class="btn btn-outline-light">Add Student</a>
+                    </div>
+                </div>
+
+                <div class="card mb-3 bg-success text-white stat-card">
+                    <div class="card-body">
+                        <h2 style="color: aliceblue;">3</h2>
+                        <h5>Total Present</h5>
+                        <a href="#" class="btn btn-outline-light">See More...</a>
+                    </div>
+                </div>
+
+                <div class="card mb-3 bg-danger text-white stat-card">
+                    <div class="card-body">
+                        <h2 style="color: aliceblue;">4</h2>
+                        <h5>Total Absent</h5>
+                        <a href="#" class="btn btn-outline-light">See More...</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Student Table -->
+            <div class="col-md-8">
+                <div class="table-responsive">
+                    <table class="table table-bordered table-responsive">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Student No.</th>
+                                <th>Name</th>
+                                <th>Status</th>
+                                <th>Gender</th>
+                                <th>Civil Status</th>
+                                <th>Nationality</th>
+                                <th>Date of Birth</th>
+                                <th>Place of Birth</th>
+                            </tr>
+                            
+                        </thead>
+                        <tbody>
+                            
+                            <tr class="student-row">
+                                <td>1</td>
+                                <td>DCT21012102</td>
+                                <td>Andrew</td>
+                                <td><span class="Status-absent bg-success text-white p-1 rounded"><b>Present</b></span></td>
+                                <td>Gay</td>
+                                <td>Student</td>
+                                <td>Filipino</td>
+                                <td>January 1, 1998</td>
+                                <td>Capas</td>
+
+                                
+                            </tr>
+                            
+                                <td>2</td>
+                                <td>DCT21012102</td>
+                                <td>Jaslee</td>
+                                <td><span class="Status-absent bg-danger text-white p-1 rounded"><b>Absent</b></span></td>
+                                <td>Gay</td>
+                                <td>Student</td>
+                                <td>Filipino</td>
+                                <td>January 5, 1892</td>
+                                <td>Capas</td>
+                                
+                            </tr>
+
+                                <td>3</td>
+                                <td>DCT27612102</td>
+                                <td>Kyle</td>
+                                <td><span class="Status-absent bg-danger text-white p-1 rounded"><b>Absent</b></span></td>
+                                <td>Female</td>
+                                <td>Student</td>
+                                <td>Filipino</td>
+                                <td>April 29, 1202</td>
+                                <td>Tarlac</td>
+                                
+                            </tr>
+
+                                <td>4</td>
+                                <td>DCT27686102</td>
+                                <td>Erwin</td>
+                                <td><span class="Status-absent bg-success text-white p-1 rounded"><b>Present</b></span></td>
+                                <td>Female</td>
+                                <td>Student</td>
+                                <td>Filipino</td>
+                                <td>May 29, 1782</td>
+                                <td>Tarlac</td>
+                                
+                            </tr>
+                            
+
+                
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Departments Carousel -->
+    <div class="container border departments-container">
+        <h1 class="section-title">Departments</h1>
+        <div id="deptCarousel" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#deptCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#deptCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#deptCarousel" data-bs-slide-to="2"></button>
+                <button type="button" data-bs-target="#deptCarousel" data-bs-slide-to="3"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="elem.png" class="d-block w-100" alt="Slide 1">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2>Elementary Department</h2>
+                        
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="JHS.png" class="d-block w-100" alt="Slide 2">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2><strong>Junior High Department</strong></h2>
+                        
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <img src="SHS.png" class="d-block w-100" alt="Slide 3">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="dept-name"><strong>Senior HIgh Department</strong></h2>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="CCS.png" class="d-block w-100" alt="Slide 3">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h2 class="dept-name"><strong>CCS</strong></h2>
+                    </div>
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#deptCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#deptCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+        </div>
+    </div>
+
+ 
+    <h1  class="section-title">PVMGO</h1>
+    <div class="container border pvmgo-container">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card text-center mb-3 border-dark">
+                    <div class="card-body">
+                        <h5 class="card-title">Vision</h5>
+                        <p class="card-text">The College of Computer Studies envisions itself to be a Dominican College community that is fully responsive and highly committed to produce competent IT students by providing them relevant and quality education.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Mission</h5>
+                        <p class="card-text">We commit ourselves in attaining academic excellence through a well-balanced Information and Technology curriculum in order to provide opportunities and development of the students in achieving quality outputs to become productive and responsible Christian Filipinos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-12">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Goals, Core Values, and Objectives</h5>
+                        <p class="card-text">We aim to provide a system of cultivating learner-centered practices that promotes the 21st century skills and a way of life that centers on faith, wisdom, patriotism.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Faith (Fides)</h5>
+                        <p class="card-text">Practice acquired understanding of Gospel values in every aspect of life.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Patriotism (Patria)</h5>
+                        <p class="card-text">Inculcate and promote Filipino Christian values.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card text-center mb-3">
+                    <div class="card-body">
+                        <h5 class="card-title">Wisdom (Sapentia)</h5>
+                        <p class="card-text">Possess knowledge and skills for effective communication to engage oneself in relevant research-based socio-cultural issues.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

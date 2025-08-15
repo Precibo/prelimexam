@@ -1,0 +1,25 @@
+/* Navbar logo size */
+.navbar-logo {
+    width: 50px;
+    height: 50px;
+}
+
+/* Custom card height */
+.custom-card {
+    height: 16rem;
+}
+
+/* Carousel title color */
+.carousel-title {
+    color: blue;
+   
+}
+
+h1 {
+  text-align: center;
+}
+
+h2 {
+  color: black;
+  
+}
